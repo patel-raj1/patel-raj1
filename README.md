@@ -4,7 +4,7 @@
 
 I build end to end: data models and REST APIs in Django, Django REST Framework and FastAPI, and fast, well-tested interfaces in React, Next.js and TypeScript.
 
-### 📦 See my work: [rajpatel-dev-tan.vercel.app](https://rajpatel-dev-tan.vercel.app)
+### 📦 See my work: [patel-raj1.vercel.app](https://patel-raj1.vercel.app)
 Case studies with screens, what I built and the hard parts.
 
 ### What I've built at work
@@ -24,4 +24,4 @@ Case studies with screens, what I built and the hard parts.
 **Testing & tools:** Vitest · React Testing Library · Django tests · Git · GitHub · Swagger/OpenAPI · Firebase
 
 ### Connect
-[Portfolio](https://rajpatel-dev-tan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raj-patel161/)
+[Portfolio](https://patel-raj1.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raj-patel161/)
